@@ -1,5 +1,7 @@
 # TC-SC-Switch｜微軟注音繁簡切換
 
+[![Download](https://img.shields.io/badge/Download-Windows%20EXE-0078D4?style=for-the-badge&logo=github)](https://github.com/Shen1789/TC-SC-Switch/releases/latest/download/ZhuyinToggle.exe)
+
 用熟悉的注音鍵盤輸入繁體或簡體中文。每執行一次 `ZhuyinToggle.exe` 就會切換一次，螢幕右下角會短暫顯示目前的輸出模式。
 
 ![繁體、簡體與錯誤通知預覽](preview.png)
